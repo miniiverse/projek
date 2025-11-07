@@ -1,0 +1,33 @@
+body {
+    font-family: 'Roboto', sans-serif;
+}
+
+.card {
+    border-radius: 12px;
+    border: none;
+}
+
+.card-body {
+    background-color: #fafafa;
+    border-radius: 12px;
+    box-shadow: inset 0 0 5px rgba(0,0,0,0.05);
+}
+
+/* Biar semua teks header tabel rata tengah */
+table thead th {
+    text-align: center !important;
+    vertical-align: middle !important; /* teksnya tetap di tengah vertikal */
+}
+
+/* Opsional — Biar tampilan header lebih clean */
+.table thead {
+    background-color: #f8f9fa; /* warna abu muda (bisa disesuaikan) */
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+table.table td.centered,
+table.table th.centered {
+    text-align: center;
+    vertical-align: middle;
+}
